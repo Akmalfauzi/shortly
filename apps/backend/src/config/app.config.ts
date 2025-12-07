@@ -1,0 +1,15 @@
+import { Env } from './env';
+
+export const AppConfig = {
+  PORT: Env.PORT,
+  NODE_ENV: Env.NODE_ENV,
+  BASE_URL: Env.BASE_URL,
+  CORS_ORIGIN: Env.CORS_ORIGIN,
+  CACHE_TTL: Env.CACHE_TTL,
+  API_VERSION: Env.API_VERSION,
+  SWAGGER_PATH: Env.SWAGGER_PATH,
+  RATE_LIMIT_MAX_REQUESTS: Env.RATE_LIMIT_MAX_REQUESTS,
+  RATE_LIMIT_WINDOW_MS: Env.RATE_LIMIT_WINDOW_MS,
+  IS_DEVELOPMENT: Env.NODE_ENV === 'development',
+  IS_PRODUCTION: Env.NODE_ENV === 'production'
+} as const;

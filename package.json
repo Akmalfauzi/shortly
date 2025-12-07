@@ -1,0 +1,20 @@
+{
+  "name": "shortly",
+  "private": true,
+  "workspaces": [
+    "apps/*"
+  ],
+  "scripts": {
+    "dev:backend": "bun --filter backend --env-file=.apps/backend/.env dev",
+    "dev:frontend": "bun --filter frontend --env-file=.apps/frontend/.env dev",
+    "dev": "bun run dev:backend & bun run dev:frontend",
+
+    "build:frontend": "bun --filter frontend build"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  }
+}
